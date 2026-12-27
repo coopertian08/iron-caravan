@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>钢铁驼队 3.0 · 北堤来电</title><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>钢铁驼队 3.1 · 北堤来电</title><style>
 :root{--a:#f2b550;--p:#eae8db;--b:#111b1c;--m:#b8c5bd;--g:#88d8c8;--r:#ff7356}*{box-sizing:border-box}body{margin:0;background:#111a1d;color:var(--p);font:15px/1.55 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;overflow:hidden;user-select:none}canvas#world,#hud,#menu,#cover,#shade{position:fixed;inset:0;width:100%;height:100%}#world{touch-action:none}#hud,#shade{pointer-events:none}#shade{background:radial-gradient(ellipse,#13160900 53%,#11161940 100%),linear-gradient(#10161770,transparent 16%,transparent 72%,#0a121684)}#hud{display:none;text-shadow:0 1px 4px #101719}#menu,#cover{background:linear-gradient(90deg,#0d1519f5,rgba(12,22,26,.83) 23%,#0b111603 66%),linear-gradient(0deg,#0a101499,transparent 36%);display:flex;align-items:center;padding:6vw}#cover{display:none;padding:2.5vh 4vw;justify-content:center;background:#08121488;backdrop-filter:blur(4px)}h1,h2,h3,p{margin:0}h1{font-weight:950;letter-spacing:.035em;font-size:clamp(48px,6.7vw,126px);line-height:1.15;color:#f2eedc}h2{font-size:24px}h3{font-size:17px}em{font-style:normal;color:var(--a)}b{color:var(--p)}.num,small,.tag,.key,kbd{font:600 12px/1.5 Consolas,monospace;letter-spacing:.06em;font-variant-numeric:tabular-nums}small{color:var(--m);font-size:13px;letter-spacing:.01em}.tag{font-size:13px;letter-spacing:.22em;color:var(--a)}.rule{width:55px;height:4px;background:var(--a);margin:23px 0}p{color:#c7cec7}.start{width:40vw;min-width:370px}.en{font:bold clamp(16px,1.9vw,34px) monospace;letter-spacing:.35em;color:var(--a);margin:9px 0 2.5vh}button,.file{font:600 14px/1.4 inherit;font-family:inherit;font-size:14px;background:#202c2e;color:var(--p);border:1px solid #546060;padding:11px 15px;cursor:pointer;letter-spacing:.03em;text-align:left}button:hover,.file:hover{background:#405052;border-color:var(--p)}button.go{background:var(--a);color:#172126;border-color:var(--a);font-weight:bold}button.go:hover{background:#ffcd7b}button:disabled{opacity:.43;cursor:default}.menuBtns{display:flex;flex-wrap:wrap;gap:9px;margin:26px 0 16px}.menuBtns button{padding:13px 21px;font-size:16px}.foot{position:fixed;bottom:4%;left:6vw;right:5vw;display:flex;justify-content:space-between}kbd{border:1px solid #bfc9bf75;background:#142328a3;padding:2px 6px;color:#fff;border-radius:3px}#top{position:absolute;top:3%;left:2.7%;border-left:4px solid var(--a);padding:0 15px;background:linear-gradient(90deg,#101b20ba,transparent)}#top strong{font-size:19px}#task{position:absolute;right:2.7%;top:3%;width:min(330px,32%);text-align:right;background:linear-gradient(270deg,#111b20b8,transparent);padding:8px 13px;border-right:3px solid var(--a);font-size:14px}#compass{position:absolute;top:3%;left:50%;transform:translateX(-50%);text-align:center}#mark{position:absolute;transform:translate(-50%,-100%);text-align:center;color:#ffcf7e;font-size:13px;white-space:nowrap}#mark span{padding:3px 8px;background:#111d20ce}#mark b{display:block;margin:auto;background:var(--a);border:2px solid #5b461d;width:12px;height:12px;transform:rotate(45deg)}#toast{position:fixed;top:20%;left:50%;transform:translateX(-50%);padding:8px 17px;background:#101a1df0;border-left:3px solid var(--a);display:none;z-index:5;pointer-events:none}#drive,#energy,#status,#action{position:absolute;bottom:5%;background:linear-gradient(120deg,#111c21e8,#172125c2);border-top:2px solid #84938a88;padding:12px 17px}#drive{left:2.7%;min-width:210px}#speed{font:bold 54px/1 monospace;letter-spacing:-.07em;margin-right:8px}#energy{right:2.7%;width:252px}#status,#action{left:50%;transform:translateX(-50%);width:clamp(230px,35vw,590px);text-align:center;font-size:14px}#action{bottom:23%;width:auto;min-width:270px;max-width:60%;border-color:var(--a)}#help{position:absolute;bottom:.8%;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:12px;color:#ddd}progress{display:block;width:100%;height:5px;appearance:none;border:0;background:#66717160;margin:5px 0 8px}progress::-webkit-progress-bar{background:#66717160}progress::-webkit-progress-value{background:var(--a)}progress.green::-webkit-progress-value{background:var(--g)}progress::-moz-progress-bar{background:var(--a)}.green{color:var(--g)}.red{color:var(--r)}.line{display:flex;align-items:center;justify-content:space-between;gap:9px}.box{width:min(1040px,94vw);max-height:94vh;overflow:auto;padding:24px;background:#111c20f5;box-shadow:0 16px 50px #0006;border-top:3px solid var(--a);scrollbar-color:#6c7873 #162225}.tabs,.btns{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.tabs button{padding:8px 14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.panel{padding:14px;background:#1f2b30;border:1px solid #37484b}.panel h3{color:var(--a);margin-bottom:6px}.panel p{font-size:14px;margin:7px 0}.panel button{padding:7px 10px;margin:5px 3px 1px 0}#sync{margin:9px 0;color:var(--g);font-size:14px}#phone{display:none}#error{position:fixed;bottom:12px;left:10%;color:#fff;background:#732f1b;z-index:9}
 @media(max-width:930px){#hud{font-size:12px}#energy{width:198px}#drive{min-width:150px}#speed{font-size:38px}#top strong{font-size:15px}#compass{top:12%}#help{font-size:10px}.start{min-width:325px}.foot{bottom:1%}small{font-size:11px}#status{width:30%}#action{bottom:31%}}
 #smoke{position:absolute;top:calc(3% + 79px);left:2.7%;padding:6px 11px;font:13px/1.45 system-ui,sans-serif;color:#dce7dc;background:linear-gradient(100deg,#0b161ad6,#0b161ac9);border-left:3px solid #96cabe}.routeStrip{max-width:810px;margin:auto}.warn{color:var(--a)}#top{padding-right:58px}#status{bottom:5%;width:auto;min-width:260px}#hud #compass{padding:5px 18px;background:linear-gradient(90deg,transparent,#0e1518b5,transparent)}#drive,#energy{padding:10px 16px;border-color:#97baa3aa}#task{background:linear-gradient(270deg,#111b20de,transparent)}.menuBtns{max-width:475px}#top small,#drive small,#energy small{color:#daded6}#menu{background:linear-gradient(90deg,#091015f7,#0f1a1dc2 26%,#14242b00 62%),linear-gradient(0deg,#0c16188a,transparent 28%,transparent 82%,#11202370)}.tag{letter-spacing:.16em}
@@ -266,10 +266,202 @@ body:has(#grab24:not([hidden])) #toast{top:max(34%,192px)}
 .choices29{display:flex;gap:4px;margin:7px 0}.choices29 button{flex:1;white-space:nowrap;margin:0;padding:6px 4px;font-size:13px}
 #night29{min-height:112px}.note29{padding:5px 0;border-top:1px solid #ffffff19;font-size:13px;color:#cad7d9}
 .grids30{display:grid;grid-template-columns:repeat(auto-fit,minmax(264px,1fr));gap:12px}.site30{display:block;width:100%;text-align:left;margin:8px 0;padding:10px}.site30.picked{border-color:#dda748}.radioBand30{background:#253535;color:#efe0b0;padding:10px 15px}.fab30{font-size:13px;line-height:1.75;color:#b4c6c6}.fab30 button{margin:5px 0 1px;display:block;width:100%}
+/* Input preferences and four touch layouts */
+.chooseMode31{display:flex;gap:3px;flex-wrap:wrap;align-items:center;margin:10px 0;width:fit-content;max-width:100%;padding:3px;background:#0d181cec;border:1px solid #415052;border-radius:7px}
+.chooseMode31 button{font-size:12px;padding:5px 12px;border:0;border-radius:4px;background:transparent;color:#aabdbd;white-space:nowrap}
+.chooseMode31 button[aria-pressed="true"]{color:#ffe2a5;background:#493d2b;box-shadow:inset 0 0 0 1px #d1a35c88}
+.noGL31{max-width:90vw;background:#142228;padding:15px;border-left:3px solid var(--a)}
+.noGL31 b{color:var(--a)}
+#touchUi31[hidden],#aim31[hidden],body:not(.touch31) #touchUi31{display:none!important}
+body.touch31{
+ --left31:max(env(safe-area-inset-left),13px);--right31:max(env(safe-area-inset-right),13px);
+ --top31:max(env(safe-area-inset-top),9px);--bt31:max(env(safe-area-inset-bottom),13px);
+ --stick31:clamp(114px,34vh,154px);--hit31:clamp(49px,14.4vh,66px);--tile31:44px;--gap31:7px;
+ --pad31:calc(2 * var(--hit31) + var(--gap31));--act31:calc(var(--bt31) + var(--pad31) + var(--gap31));
+ --bar31:calc(var(--top31) + var(--tile31) + 6px);
+ overscroll-behavior:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-text-size-adjust:100%;
+}
+body[data-device=tablet]{--stick31:clamp(158px,22vmin,205px);--hit31:clamp(70px,9vmin,90px);--gap31:11px;--tile31:53px;--left31:max(env(safe-area-inset-left),26px);--right31:max(env(safe-area-inset-right),26px);--bt31:max(env(safe-area-inset-bottom),32px);--top31:max(env(safe-area-inset-top),18px)}
+.touch31 button,.touch31 summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.touch31 input{-webkit-user-select:text;user-select:text;font-size:16px}
+.touch31 #hud :is(#compass,#energy,#drive,#help,#journey,#action,#top,#task,#smoke,#pursuit,#status,#gripPanel,#echo,#evade25,#layoutKey),.touch31 #lift28{display:none!important}
+.touch31 #hud{overflow:hidden}
+#touchUi31{position:fixed;inset:0;pointer-events:none;color:#f7f2df;text-shadow:0 1px 3px #000;font-variant-numeric:tabular-nums;z-index:3;line-height:1.22}
+#touchUi31 button,#stick31{pointer-events:auto;touch-action:none;user-select:none;-webkit-user-select:none}
+#touchUi31 button{padding:0;margin:0;display:flex;flex-flow:column;justify-content:center;align-items:center;gap:3px;text-align:center;
+ background:linear-gradient(135deg,#1d3035e8,#0d181cd4);border:1px solid #e6f1e261;box-shadow:inset 0 1px #fff1,0 3px 7px #08121545;border-radius:12px;color:#ecf2eb;font-size:13px;font-weight:600;letter-spacing:.03em;line-height:1.1}
+#touchUi31 svg{width:1.52em;height:1.52em;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round;fill:none;pointer-events:none}
+#bar31{position:absolute;top:var(--top31);left:var(--left31);right:var(--right31);display:grid;align-items:start;gap:8px;grid-template-columns:max-content minmax(80px,1fr) auto}
+#info31,#navBox31,#meter31{display:flex;flex-direction:column;justify-content:center;padding:5px 11px;background:#0c1b21e3;border:1px solid #cedad333;border-radius:6px;gap:3px;min-height:var(--tile31)}
+#info31{border-left:3px solid #ebb663}
+#bar31 b{color:#ffd187;font-size:13px;font-weight:650;letter-spacing:.04em}
+#bar31 small,#meter31 small{font:500 12px/1.25 system-ui;letter-spacing:.025em;color:#eaf1eb;white-space:pre}
+#info31.risk31{border-color:#fe714a}
+#info31.risk31 small,#context31.warn31{color:#ff9d78}
+#navBox31{align-items:stretch;text-align:center;max-width:440px;justify-self:center;width:100%;position:relative}
+#navBox31>*{white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis}
+#context31.busy31:after{content:"";height:3px;position:absolute;left:0;bottom:-1px;width:var(--done);background:#76d6b9}
+#barKeys31{display:flex;gap:5px}
+#barKeys31 button{width:var(--tile31);height:var(--tile31);font-size:11px;border-radius:8px}
+#barKeys31 button svg{width:18px;height:18px}
+#stick31{position:absolute;left:calc(var(--left31) + 11px);bottom:calc(var(--bt31) + 14px);height:var(--stick31);width:var(--stick31);border-radius:50%;background:radial-gradient(circle,#12272ebd 0 43%,#19282c70 44% 60%,#101e23b5 61%);border:2px solid #f6f5db85;box-shadow:0 0 0 4px #12212352,inset 0 0 0 1px #151e20}
+#stick31:before,#stick31:after{content:"";position:absolute;top:6%;left:50%;width:1px;height:88%;background:#d9e6df55}
+#stick31:after{transform:rotate(90deg)}
+.comp31{position:absolute;inset:4%;border-radius:50%;background:repeating-conic-gradient(#f6f1cb6e 0deg 2deg,transparent 2deg 15deg);mask:radial-gradient(circle,#0000 64%,#000 65%);-webkit-mask:radial-gradient(circle,#0000 64%,#000 65%)}
+#nub31{position:absolute;z-index:1;left:30%;top:30%;height:40%;width:40%;background:linear-gradient(140deg,#607679,#17282d);border:2px solid #d5e1d8;box-shadow:0 3px 7px #0007,inset 0 0 0 5px #1c292e80;border-radius:50%}
+#nub31:after{content:"";position:absolute;inset:38%;border-radius:50%;background:#e2e1c8}
+#stick31.held31 #nub31{border-color:#ffd28b;background:linear-gradient(145deg,#a98041,#3d3322)}
+#sticklabel31{display:block;position:absolute;top:102%;width:100%;text-align:center;font-size:11px;letter-spacing:.18em;color:#fff4d3;text-shadow:0 1px 4px #000}
+#deck31{position:absolute;right:calc(var(--right31) + 5px);bottom:var(--bt31)}
+.pad31{display:grid;grid-template-columns:repeat(2,var(--hit31));grid-auto-rows:var(--hit31);gap:var(--gap31)}
+#touchUi31 .pad31 button{border-radius:32%;font-size:clamp(12px,3.1vmin,15px)}
+#touchUi31 .pad31 .action31{background:linear-gradient(145deg,#ffd588,#dda54b);color:#221e17;border-color:#ffe3ae}
+#touchUi31 .pad31 .focus31{border:2px solid #ffd58d;background:linear-gradient(150deg,#3d352ded,#1a2225eb);color:#ffdc9d}
+#touchUi31 [data-key31=brake]{background:#5a2d21e8;color:#ffe5d2;border-color:#ffac89}
+.aux31{display:flex;justify-content:end;gap:5px;margin-bottom:var(--gap31)}
+#touchUi31 .aux31 button,#touchUi31 #aim31{font-size:13px;height:var(--tile31);width:calc(var(--tile31) + 6px);border-radius:10px}
+#touchUi31 #aim31{position:absolute;left:var(--left31);bottom:calc(var(--bt31) + var(--stick31) + 28px)}
+#touchUi31 button.held31,#touchUi31 button:active{background:#fff2bf;color:#182123;transform:scale(.94)}
+#meter31{position:absolute;left:50%;bottom:var(--bt31);transform:translateX(-50%);display:grid;grid-template-columns:auto auto;align-items:baseline;gap:1px 6px;padding:5px 12px;border-bottom:2px solid #e1ae5a}
+#velocity31{font:700 22px/1.18 system-ui;color:#ffd48a}
+#unit31{font-size:11px}
+#stock31{grid-column:1/-1;text-align:center;color:#a4e2d4!important}
+[data-role=foot] #meter31{display:none}
+.touch31 #hud.footMode #belt19{bottom:var(--bt31);padding:2px;gap:3px;border-radius:7px}
+.touch31 #hud.footMode #belt19 button{height:48px;width:43px;padding:2px;margin:0;border-radius:4px;min-width:0}
+.touch31 #hud.footMode #belt19 .bagKey{display:none}
+.touch31 #hud.footMode #belt19 button span{font-size:9px}
+.touch31 #hud.footMode #belt19 .bagArt{height:68%}
+.touch31 #hud .poi28{font-size:10px;max-width:22vw;line-height:1.22}
+.touch31 .poi28 b{font-size:11px}
+.touch31 #hud #mark{font-size:11px}
+.touch31 #hud .fixture{font-size:12px;min-height:38px;padding:6px}
+body.touch31 #toast{top:calc(var(--bar31) + 5px)!important;text-align:center;max-width:min(70vw,480px);font-size:12px;line-height:1.35;padding:6px 12px;z-index:110}
+.touch31 #grab24{top:calc(var(--bar31) + 6px);max-width:66vw;min-width:0;font-size:12px}
+body.touch31:has(#grab24:not([hidden])) #toast{display:none!important}
+.touch31 #cover{z-index:12;backdrop-filter:none}
+.touch31 #menu{padding:var(--top31) var(--right31) var(--bt31) var(--left31);overscroll-behavior:contain;align-items:safe center}
+.touch31 #menu .start{min-width:0;width:min(100%,425px);padding:10px 12px 20px}
+.touch31 #menu .foot{display:none}
+.touch31 #menu h1{font-size:clamp(37px,8vmin,64px);margin:4px 0;line-height:1.25}
+.touch31 #menu .en{margin:3px 0 8px;font-size:13px}
+.touch31 #menu .start>p{font-size:13px;line-height:1.6;color:#dee9df;margin:9px 0}
+.touch31 .chooseMode31 button{min-height:38px;font-size:13px;padding:5px 11px}
+.touch31 .menuBtns{display:flex;gap:7px;margin:12px 0}
+.touch31 #menu button:not(.chooseMode31 *){min-height:42px;border-radius:5px;line-height:1.28;font-size:14px;padding:9px 13px}
+.touch31 #buttons button.go{font-size:16px;flex-basis:100%;min-height:49px}
+.touch31 #buttons button:not(.go){flex-grow:1;text-align:center}
+.touch31 #menu .start .rule{margin:7px 0}
+.touch31 #menu #newTrial,.touch31 #menu #northTrial,.touch31 #menu .drills{flex-wrap:wrap}
+.touch31 #menu #newTrial{display:flex;gap:5px}
+.touch31 #backruns{max-width:100%}
+.touch31 #menu summary{padding:12px 0}
+.touch31 #cover:not(:has(#work20)){padding:var(--top31) var(--right31) var(--bt31) var(--left31);align-items:center;justify-content:center}
+.touch31 #box:not(:has(#work20)){padding:12px 14px 18px;max-height:100%;max-width:100%;font-size:14px;scrollbar-width:thin;overscroll-behavior:contain;touch-action:pan-y;overflow:auto;overflow-wrap:anywhere}
+.touch31 #box:not(:has(#work20)) button{min-height:42px;white-space:normal;line-height:1.32;border-radius:5px}
+.touch31 #box:not(:has(#work20)) :is(p,button){font-size:13px}
+.touch31 #box:not(:has(#work20)) .panel{min-width:0;padding:12px}
+.touch31 #box:not(:has(#work20)) h2{font-size:20px;margin:4px 0}
+.touch31 #box>.line:first-child,.touch31 #bag19>header{position:sticky;top:-12px;z-index:8;background:#142227;padding:5px 0;border-bottom:1px solid #394847}
+.touch31 #box .tabs{flex-wrap:wrap;margin:8px 0;gap:4px}
+.touch31 #box .tabs button{padding:6px 10px}
+.touch31 #box .line{flex-wrap:wrap}
+.touch31 #box h3{font-size:16px}
+.touch31 #bag19>header{gap:5px;flex-wrap:wrap}
+.touch31 #box .bagLoad{width:125px;font-size:12px}
+.touch31 #bag19>header small{display:none}
+.touch31 #bag19 header button{padding:6px 8px}
+.touch31 #bag19 footer{align-items:start;flex-wrap:wrap}
+.touch31 #bag19 .itemGrid{gap:5px}
+.touch31 #bag19 .kitCell{padding:2px;min-width:0;aspect-ratio:auto;height:74px}
+.touch31 #bag19 .kitCell span{font-size:11px}
+.touch31 #bag19 .itemGrid svg{max-height:42px}
+.touch31 #bag19 h4 button{padding:4px 10px;margin-left:7px}
+.touch31 #bag19 .bagCols{gap:10px}
+.touch31 #box:has(#radio26){width:min(100%,690px);background:#0b151af7}
+.touch31 #radio26 :is(p,blockquote),.touch31 .note26{font-size:14px;line-height:1.6;margin:9px 0}
+.touch31 #radio26 button{width:100%;text-align:center;font-size:16px!important}
+.touch31 #cover:has(#work20){padding:0}
+.touch31 #work20{grid-template-columns:minmax(0,1fr) min(34vw,320px)}
+.touch31 #editRail{padding:var(--top31) var(--right31) var(--bt31) 10px;overflow:auto;min-height:0;gap:7px}
+.touch31 #work20 button{font-size:13px;min-height:42px;padding:6px 4px}
+.touch31 #editRail>*{flex-shrink:0}
+.touch31 .caption20{top:var(--top31);left:var(--left31);padding:3px 9px}
+.touch31 #work20 .caption20 h2{font-size:18px;margin:2px 0}
+.touch31 #work20 .tip20{font-size:12px;white-space:normal;width:90%;bottom:var(--bt31);text-align:center;padding:6px}
+.tools31{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:7px;margin:12px 0}
+.tools31 button{padding:9px 6px;text-align:center}
+@media (max-height:470px) and (orientation:landscape){
+ .touch31 #menu .start{width:min(61vw,425px);padding:0 9px}
+ .touch31 #menu .start>p,.touch31 #menu .en,.touch31 #menu .rule{display:none}
+ .touch31 #menu .tag{font-size:12px}
+ .touch31 #menu .start h1{font-size:36px;margin:6px 0}
+ .touch31 #menu .menuBtns{margin:6px 0}
+ .touch31 #menu .chooseMode31{margin:6px 0}
+ .touch31 #radio26 :is(blockquote,p),.touch31 .note26{margin:5px 0;line-height:1.4;font-size:13px}
+ .touch31 #radio26 blockquote{padding:7px}
+ .touch31 #radio26 .tag{font-size:11px}
+ .touch31 #hud .poi28{display:none}
+ .touch31 #hud .item27{font-size:11px}
+}
+@media(max-width:700px){
+ .touch31 #box .baygrid,.touch31 #box .grid,.touch31 .grids30,.touch31 #box .bagCols{grid-template-columns:minmax(0,1fr)}
+ .touch31 #box .grid>*{min-width:0}
+ .touch31 .doors26{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .touch31 #bag19 .itemDetail{min-height:50px}
+ .touch31 #bag19 header h2{font-size:16px!important}
+ .touch31 #box .bagLoad{width:107px}
+ .touch31 #menu #newTrial button{flex:1;min-width:70px;font-size:13px;padding:6px}
+ .touch31 #work20 .views20{grid-template-columns:repeat(2,1fr)}
+ .touch31 #work20 :is(.edBottom,.pair20,.stockGrid20){gap:4px}
+}
+@media (max-width:650px) and (orientation:landscape){
+ body.touch31{--tile31:40px;--left31:max(env(safe-area-inset-left),7px);--right31:max(env(safe-area-inset-right),7px)}
+ .touch31 #hud.footMode #belt19 button{width:38px;height:44px}
+ .touch31 #info31 {padding-inline:6px}
+ #bar31{gap:4px}
+}
+@media (orientation:portrait){
+ body.touch31{--bar31:calc(var(--top31) + var(--tile31) + 60px)}
+ body[data-device=phone]{--left31:max(env(safe-area-inset-left),10px);--right31:max(env(safe-area-inset-right),10px);--bt31:max(env(safe-area-inset-bottom),25px);--stick31:clamp(106px,33vw,154px);--hit31:clamp(50px,15.8vw,74px);--tile31:clamp(40px,11.7vw,48px)}
+ .touch31 #bar31{grid-template-columns:minmax(0,1fr) auto;gap:6px}
+ .touch31 #info31{padding-inline:7px;justify-self:start;max-width:100%}
+ .touch31 #info31>*{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+ .touch31 #navBox31{grid-row:2;grid-column:1/-1;min-height:43px}
+ .touch31 #navBox31 b{font-size:14px}
+ .touch31 #stick31{left:calc(var(--left31) + 7px)}
+ .touch31 #meter31{bottom:calc(var(--act31) + var(--tile31) + 14px);max-width:90%}
+ .touch31 #hud.footMode #belt19{bottom:calc(var(--act31) + var(--tile31) + 14px)}
+ .touch31 #hud.footMode #belt19 button{width:50px;height:52px}
+ .touch31 #menu{padding-inline:var(--left31);background:linear-gradient(95deg,#0b171af2,#09101470)}
+ .touch31 #work20{grid-template-columns:minmax(0,1fr);grid-template-rows:43% 57%}
+ .touch31 #editRail{padding:9px var(--right31) var(--bt31) var(--left31)}
+ .touch31 #work20 .tip20{bottom:5px}
+ .touch31 .poi28{display:none}
+}
+@media (max-width:365px){
+ .touch31 #barKeys31{gap:3px}
+ .touch31 .chooseMode31 button{padding-inline:7px}
+ .touch31 #info31 small,.touch31 #info31 b{font-size:10px}
+ .touch31 #deck31{right:var(--right31)}
+ .touch31 #box:not(:has(#work20)){padding-inline:9px}
+}
+@media(orientation:portrait) and (min-width:660px) and (min-height:900px){
+ .touch31 #meter31,.touch31 #hud.footMode #belt19{bottom:var(--bt31)}
+}
+#rescue31:not([hidden]){display:block;position:fixed;z-index:8;top:max(9px,env(safe-area-inset-top));right:max(9px,env(safe-area-inset-right));color:#ffe3a7;background:#17262b;border:1px solid #be955b;border-radius:8px;min-height:44px;padding:0 14px;touch-action:manipulation}
+#rescue31[hidden]{display:none!important}
 </style></head><body><div id="injury24"></div><div id="grab24" hidden><b id="till24"></b><span id="brace24"></span><div id="effort24"></div><i id="time24"></i></div><div id="look23" hidden></div><canvas id="world"></canvas><div id="shade"></div><div id="hud"><div id="evade25" hidden></div><button id="layoutKey" onclick="layoutBegin()">N　布置车厢</button><div id="belt19" hidden></div><div id="fieldDot"><i></i><i></i><i></i><i></i></div><div id="pursuit" hidden></div><div id="echo" hidden></div><div id="journey"></div><div id="smoke"></div><div id="top"></div><div id="task"></div><div id="compass"></div><div id="mark"></div><div id="drive"></div><div id="energy"></div><div id="status"></div><div id="action"></div><div id="gripPanel" hidden></div><div id="help">W S 加速 / 倒车　 A D 转向　 空格 制动　 Q 动力　 X 熄火　 V 视角　 G 作业　 F 离车　 B 后车厢　 E 背包 / 卸货　 Tab 基地　 M 地图　6 手动挡　7 差速锁　8 守电　Esc 暂停</div></div>
-<div id="menu"><div class="start"><div class="tag">IC — 30　 /　北堤来电</div><div class="rule"></div><h1>钢铁驼队</h1><div class="en">IRON CARAVAN</div><p>F 下车　 空格跳跃　 左键攻击　 V 切视角<br>G 搜车　 B 后厢　 O 登梯　 F3 车辆工程</p><div class="menuBtns" id="buttons">正在装载车体与路网…</div><div id="carryNote"></div><label class="seed">行程编号　<input id="seedBox" placeholder="留空随机 · 可填六位数字" maxlength="6" inputmode="numeric"></label><div id="northTrial"></div><div id="newTrial"></div><details id="backruns"><summary>其他演练　/　13</summary><div id="truckRuns"></div><div id="passTrial"></div><div id="flowTrial"></div><div class="drills"><div id="siegeTrial"></div><div id="echoTrial"></div><div id="wetTrial"></div></div></details><small>PC 离线试玩　·　键鼠 / 手柄　·　自动存档</small></div><div class="foot"><small>废土公路　/　北线 07　　·　　昼 10 分钟　 夜 5 分钟</small><small>FIELD BUILD　 2.6</small></div></div>
+<div id="menu"><div class="start"><div class="tag">IC — 31　 /　北堤来电</div><div class="rule"></div><h1>钢铁驼队</h1><div class="en">IRON CARAVAN</div><p>F 下车　 空格跳跃　 左键攻击　 V 切视角<br>G 搜车　 B 后厢　 O 登梯　 F3 车辆工程</p><div id="choose31"></div><div class="menuBtns" id="buttons">正在装载车体与路网…</div><div id="carryNote"></div><label class="seed">行程编号　<input id="seedBox" placeholder="留空随机 · 可填六位数字" maxlength="6" inputmode="numeric"></label><div id="northTrial"></div><div id="newTrial"></div><details id="backruns"><summary>其他演练　/　13</summary><div id="truckRuns"></div><div id="passTrial"></div><div id="flowTrial"></div><div class="drills"><div id="siegeTrial"></div><div id="echoTrial"></div><div id="wetTrial"></div></div></details><small>触屏 / 键鼠 / 手柄　·　自动存档</small></div><div class="foot"><small>废土公路　/　北线 07　　·　　昼 10 分钟　 夜 5 分钟</small><small>FIELD BUILD　 3.1</small></div></div>
 <button hidden id="lift28" onclick="toggleRoof28()">O　登梯上车顶</button><div id="cover"><div class="box" id="box"></div></div><div id="toast"></div><div id="error"></div><input id="importer" type="file" accept=".json" hidden>
-<script>window.onerror=(msg,url,l)=>{document.getElementById('error').textContent=msg+' / '+l}</script>
+<script>window.onerror=(msg,url,l)=>{
+ let box=document.getElementById('error')
+ if(/WebGL context/i.test(msg)){
+  box.hidden=true
+  document.getElementById('buttons').innerHTML='<div class="noGL31"><b>浏览器未能启动 3D 图形</b><p>请用系统浏览器 Safari、Chrome 或 Edge 打开此网址。若仍无法启动，请开启图形加速并重启浏览器。</p><button onclick="location.reload()">重试</button></div>'
+  document.querySelector('.seed').hidden=true;document.getElementById('backruns').hidden=true
+ }else box.textContent=msg+' / '+l
+}</script>
 <script>/*
 The MIT License
 
@@ -1371,7 +1563,7 @@ function bodyState23(){if(move23?.owner!==S)resetBody23();return move23}
 function wantsSprint23(){return (keys.ShiftLeft||keys.ShiftRight)&&!S.exhausted&&!braceAim()&&!S.reload&&!S.swing}
 function travel23(dt){
  let m=bodyState23(),walking=S.onfoot&&!S.job&&!S.action25&&mode==='play',a=S.pa
- let z=walking?(+!!keys.KeyW-+!!keys.KeyS):0,x=walking?(+!!keys.KeyD-+!!keys.KeyA):0
+ let z=walking?(+(keys.KeyW||0)-+(keys.KeyS||0)):0,x=walking?(+(keys.KeyD||0)-+(keys.KeyA||0)):0
  let input=Math.hypot(z,x),run=wantsSprint23()&&z>0
  let speed=(braceAim()?1.11:run?runSpeed23:walkSpeed23)*(z<0?.78:1)*(1-kitMassOf(S.slots)*.0065)
  if(holder24())speed*=.12
@@ -3116,16 +3308,302 @@ function chaseText(){
  (S.onfoot?'立刻回车':('Y 交 '+(toll())+' 份料　I 交 1 份食物'))+
  (p.state==='chase'?'':'　剩 '+Math.ceil(tt)+' 秒')
 }
+// Keep per-device preferences outside the survival save.
+const devices31=['auto','phone','tablet','pc']
+let pref31='auto',seenFinger31=false,split31=false
+try{pref31=localStorage.getItem('ic-input31')||'auto'}catch{}
+if(!devices31.includes(pref31))pref31='auto'
+function auto31(){
+ const touch=seenFinger31||matchMedia('(pointer:coarse)').matches||navigator.maxTouchPoints>0&&(!matchMedia('(pointer:fine)').matches||navigator.platform==='MacIntel')
+ if(!touch)return 'pc'
+ return Math.min(innerHeight,innerWidth)>=600?'tablet':'phone'
+}
+function kind31(){return pref31==='auto'?auto31():pref31}
+function usingTouch31(){return kind31()!=='pc'}
+const lang31={auto:'自动',phone:'手机',tablet:'平板',pc:'电脑'}
+function selectMode31(){
+ return '<div class="chooseMode31" aria-label="操控模式">'+devices31.map(id=>'<button aria-pressed="'+(pref31===id)+'" onclick="setMode31(\''+id+'\')">'+lang31[id]+(id==='auto'?' · '+lang31[auto31()]:'')+'</button>').join('')+'</div>'
+}
+function touchGuide31(){
+ return '<p>左摇杆前推加速，后拉先减速再倒车，左右转向。松开油门仍有惯性，长按刹车停稳。滑动画面空白处转动视角。</p><p>下车后，向前推到底奔跑。点快捷栏换装备，滑动瞄准，点射击或按住挥斧。靠近商铺、汽车、补给点时点搜查或作业。</p><p>点「更多」找车队、电台和车辆工程。停稳进后厢，点布置再点地板放置家具。「暂停」可切换操控和导出存档。建议横屏游玩。</p>'
+}
+const art31={
+ map:'M3 5l6-3 6 3 6-3v17l-6 3-6-3-6 3zM9 2v17M15 5v17',
+ bag:'M9 5V3h6v2 M5 20V9a4 4 0 014-4h6a4 4 0 014 4v11z M8 20v-7h8v7 M10 9h4 M3 13v5 M21 13v5',
+ view:'M2 12Q12 -2 22 12Q12 26 2 12z M15 12a3 3 0 11-6 0 3 3 0 116 0',
+ pause:'M7 4h3v16H7z M14 4h3v16h-3z',
+ more:'M4 7h5M13 7h7M4 17h9M17 17h3 M9 5h4v4H9z M13 15h4v4h-4z',
+ truck:'M2 5h12v12H8m-5 0H2V5 m12 4h4l4 5v3h-2 M14 17h2 M8 17a2.4 2.4 0 11-4.8 0 2.4 2.4 0 114.8 0 M20 17a2 2 0 11-4 0 2 2 0 114 0',
+ exit:'M12 3H4v18h8 M9 12h12m-5-5 5 5-5 5',
+ brake:'M19 12a7 7 0 11-14 0 7 7 0 1114 0 M4 5a11 11 0 000 14 M20 5a11 11 0 010 14 M12 8v5 M12 16v.1',
+ loot:'M3 7l9-5 9 5v10l-9 5-9-5z M3 7l9 5 9-5 M12 12v10 M7 5l9 5v4',
+ jump:'M12 18V3m-7 7 7-7 7 7M5 21h14',
+ hit:'M4 21L17 4M10 6l6-4 6 5-2 7-6-5',
+ aim:'M20 12a8 8 0 11-16 0 8 8 0 1116 0 M12 1v6m0 10v6 M1 12h6m10 0h6',
+ ladder:'M6 2v20M18 2v20M6 4h12M6 9h12M6 14h12M6 19h12',
+ cabin:'M3 20V4h18v16z M9 20V9h6v11M3 9h18',
+ light:'M12 4H9a8 8 0 000 16h3V4 M16 6h5m-5 6h5m-5 6h5',
+ stop:'M5 5h14v14H5z',panel:'M3 3h18v18H3zM12 3v18M3 12h18'
+}
+function glyph31(id){return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+art31[id]+'"/></svg>'}
+function key31(code,text,icon,cls=''){
+ return '<button type="button" class="'+cls+'" data-key31="'+code+'" aria-label="'+text+'">'+(icon?glyph31(icon):'')+'<span>'+text+'</span></button>'
+}
+const pads31=new Map()
+let scheme31='',ui31='',role31='',touchTime31=-1,aimLock31=false
+function roleNow31(){return S.ops28?.roof?'roof':S.inside?'room':S.onfoot?'foot':'road'}
+function setMode31(id){
+ if(!devices31.includes(id))return
+ pref31=id;try{localStorage.setItem('ic-input31',id)}catch{}
+ setDevice31(true)
+ if(mode==='panel'&&tab==='pause')panel('pause')
+}
+function setDevice31(force=false){
+ let k=kind31()
+ if(!force&&k===scheme31)return
+ dropTouch31();scheme31=k;ui31=''
+ document.body.dataset.device=k
+ document.body.classList.toggle('touch31',k!=='pc')
+ $('choose31').innerHTML=selectMode31()
+ let intro=document.querySelector('#menu .start>p')
+ intro.innerHTML=k==='pc'?'F 下车　 空格跳跃　 左键攻击　 V 切视角<br>G 搜车　 B 后厢　 O 登梯　 F3 车辆工程':'左手摇杆移动　·　右手滑动视角<br>靠近目标后点搜查，横屏视野更宽'
+ if(k==='pc')split31=false
+ resize();frame=0;redraw20=true
+}
+function deckKeys31(r){
+ const k=key31
+ let act=r==='foot'?[['KeyF','上车','truck'],['KeyG','搜查','loot'],['Space','跳跃','jump'],['strike','挥斧','hit']]:
+ r==='room'?[['KeyB','驾驶室','truck'],['KeyG','使用','loot'],['KeyN','布置','panel'],['KeyO','上车顶','ladder']]:
+ r==='roof'?[['KeyO','下梯','ladder'],['KeyG','部署','panel'],['Space','跳跃','jump'],['KeyU','车队','cabin']]:
+ [['KeyF','下车','exit'],['KeyG','作业','loot'],['KeyB','后厢','cabin'],['brake','刹车','brake']]
+ let alt=r==='foot'?[['KeyC','推击'],['KeyX','翻滚'],['assist','照明']]:r==='road'?[['KeyH','车灯'],['KeyQ','动力'],['KeyX','熄火']]:[]
+ $('deck31').innerHTML='<div class="aux31">'+alt.map(b=>k(...b)).join('')+'</div><div class="pad31">'+act.map(([id,n,g],i)=>k(id,n,g,i===1?'action31':i===3?'focus31':'')).join('')+'</div>'
+ $('sticklabel31').textContent=({road:'驾驶',foot:'步行',roof:'车顶',room:'后厢'})[r]
+}
+function dropTouch31(){
+ for(let id of [...pads31.keys()])release31(id)
+ if(aimLock31){drag=false;aimLock31=false}
+}
+function release31(id){
+ let q=pads31.get(id);if(!q)return
+ pads31.delete(id)
+ if(q.cmd==='stick'){
+  for(let key of ['KeyW','KeyA','KeyS','KeyD','ShiftLeft'])keys[key]=false
+  $('nub31').style.transform='';$('stick31').classList.remove('held31')
+ }
+ if(q.cmd==='strike')woodHeld=false
+ if(q.cmd==='brake')keys.Space=false
+ q.el.classList.remove('held31')
+}
+function syncTouch31(){
+ let r=roleNow31(),stamp=mode+'/'+r+'/'+(S.job?.id||'-')+'/'+S.tip.side
+ if(ui31===stamp)return
+ ui31=stamp;dropTouch31()
+ $('touchUi31').hidden=scheme31==='pc'||mode!=='play'
+ $('rescue31').hidden=scheme31!=='pc'||mode!=='play'||!(navigator.maxTouchPoints||seenFinger31)
+ if(scheme31==='pc')return
+ if(role31!==r){role31=r;$('touchUi31').dataset.role=r;deckKeys31(r)}
+ if(mode==='play'){if(S.onfoot)placeAim(null);readout31()}
+}
+function sampleStick31(q,e){
+ let x=(e.clientX-q.x)/q.rad,y=(q.y-e.clientY)/q.rad,d=Math.hypot(x,y)
+ let scale=1/Math.max(d,1)
+ $('nub31').style.transform='translate('+(q.rad*x*scale)+'px,'+(-q.rad*y*scale)+'px)'
+ let magnitude=clamp((d-.12)/.88,0,1)
+ function curve(v,t){return Math.sign(v)*Math.max(0,(Math.abs(v)-t)/(1-t))}
+ x=curve(x/Math.max(.0001,d),.14)*magnitude
+ y=curve(y/Math.max(.0001,d),.12)*magnitude
+ if(role31==='road'){
+  if((x||y)&&S.ops28?.pilot)cancelPilot28()
+  if(y&&!q.start&&!S.mode&&!S.job&&!S.tip.side&&!S.fold&&!S.wing&&!S.exitDelay){power(fitted26('ev')?2:1);q.start=true}
+  x*=.56+.44*x*x
+ }
+ keys.KeyW=Math.max(0,y);keys.KeyS=Math.max(0,-y);keys.KeyD=Math.max(0,x);keys.KeyA=Math.max(0,-x)
+ keys.ShiftLeft=role31!=='road'&&y>.81
+}
+function relayKey31(code,shiftKey=false){
+ command31({code,shiftKey,repeat:false,preventDefault(){}})
+ keys[code]=false
+}
+function extra31(){
+ const r=roleNow31(),list=[['KeyU','车队 / 休息'],['Tab','移动基地'],['Enter','紧急撤离'],['KeyM','地图'],['KeyE','背包'],['KeyH','照明']]
+ if(r==='foot')list.push(['KeyY','招募幸存者'],['KeyR','装填'],['KeyQ','换肩'],['KeyK','面罩'],['KeyB','进入后厢'],['KeyJ','角色演练观察'])
+ if(r==='room')list.push(['F3','车辆工程'],['F2','电台'],['Space','小跳'],['KeyN','布置'],...berths.map(([n],i)=>['fixture'+i,n]))
+ if(r==='roof')list.push(['Digit1','二层平台'],['Digit2','左侧机枪'],['Digit3','右侧机枪'])
+ if(r==='road')list.push(['F3','车辆工程'],['F2','路况电台'],['Digit3','检修'],['!KeyU','卸货 / 取回'],['KeyP','光伏翼'],['KeyZ','辅机'],['!KeyZ','发电功率'],['KeyR','供暖'],['Digit1','柴油'],['Digit2','电驱'],['KeyY','交涉'],['KeyI','拒绝交涉'],['KeyC','定速'],['KeyT','营地导航'],['KeyO','补给点'],['KeyL','换路线'],['KeyJ','雨刮'],['KeyN','鸣笛'],['Digit0','绞盘'],['!KeyG','切换作业'],['Digit9','充电'],['Digit8','守电'],['Digit7','差速锁'],['KeyK','缓速器'],['Slash','低速'],['Digit6','变速箱'],['Comma','降挡'],['Period','升挡'],['BracketLeft','左侧脱钩'],['BracketRight','右侧脱钩'])
+ freezeKit('touch31')
+ $('box').innerHTML='<div class="line"><h2>快捷操作</h2>'+btn('返回游戏','closePanel()',true)+'</div><div class="tools31">'+list.map(([id,n])=>btn(n,"extraKey31('"+id+"')")).join('')+'</div><small>此菜单中时间继续流动。暂停和操控设置在右上角。</small>'
+}
+function extraKey31(id){
+ closePanel()
+ if(id.startsWith('fixture'))roomUse(Number(id.slice(7)))
+ else relayKey31(id.replace('!',''),id.startsWith('!'))
+ syncTouch31()
+}
+function hit31(cmd){
+ if(mode!=='play')return
+ if(cmd==='more'||cmd==='KeyG'&&S.ops28?.roof&&!S.job)extra31()
+ else if(cmd==='assist'){
+  if(S.tool==='gun')relayKey31('KeyR')
+  else relayKey31('KeyH')
+ }else if(cmd==='aim'){
+  if(S.tool==='gun'){aimLock31=!aimLock31;drag=aimLock31;placeAim(null)}
+  else relayKey31('KeyY')
+ }else relayKey31(cmd)
+ syncTouch31()
+}
+function fingerStart31(e){
+ if(e.pointerType==='touch'&&!seenFinger31){seenFinger31=true;ui31='';if(pref31==='auto')setDevice31()}
+ if(scheme31==='pc'||mode!=='play'||e.button!==0)return
+ let el=e.target.closest('[data-key31]')||(e.target===canvas?canvas:null)
+ if(!el)return
+ e.preventDefault();e.stopImmediatePropagation()
+ syncTouch31()
+ let cmd=el.dataset.key31||'look'
+ if([...pads31.values()].some(q=>q.cmd===cmd))return
+ let q={cmd,el,x:e.clientX,y:e.clientY}
+ if(cmd!=='look')advance()
+ if(mode!=='play')return
+ pads31.set(e.pointerId,q);el.setPointerCapture(e.pointerId)
+ if(cmd!=='look')el.classList.add('held31')
+ if(cmd==='stick'){
+  let a=el.getBoundingClientRect()
+  q.x=a.left+a.width*.5;q.y=a.top+a.height*.5;q.rad=Math.max(24,a.width*.34)
+  sampleStick31(q,e)
+ }else if(cmd==='strike'){
+  placeAim(null);woodHeld=S.tool==='axe';attackField()
+ }else if(cmd==='brake'){
+  if(S.ops28?.pilot)cancelPilot28()
+  keys.Space=true
+ }else if(['Space','KeyX','KeyC'].includes(cmd)){
+  q.fired=true;hit31(cmd)
+ }
+}
+function fingerMove31(e){
+ let q=pads31.get(e.pointerId)
+ if(!q||mode!=='play'){
+  if(scheme31!=='pc'&&e.pointerType==='touch'&&e.target===canvas)e.stopImmediatePropagation()
+  return
+ }
+ e.stopImmediatePropagation()
+ if(q.cmd==='stick'){sampleStick31(q,e);return}
+ if(q.cmd!=='look'&&q.cmd!=='strike')return
+ let dx=e.clientX-q.x,dy=e.clientY-q.y
+ q.x=e.clientX;q.y=e.clientY
+ let f=clamp(3.04/Math.min(innerHeight,innerWidth),.0048,.009)*(braceAim()?.54:1)
+ if(portrait23.active){portrait23.yaw+=dx*f;portrait23.tilt=clamp(portrait23.tilt+dy*f,-.17,1.14);return}
+ if(S.onfoot){S.pa+=dx*f;placeAim(null)}
+ else orbit+=dx*f*(eye||S.inside?1:-1)
+ pitch=clamp(pitch+dy*f*.72,S.onfoot||S.inside?-.9:.045,1.22)
+}
+function fingerEnd31(e){
+ let q=pads31.get(e.pointerId)
+ if(!q)return
+ if(e.cancelable)e.preventDefault()
+ e.stopImmediatePropagation()
+ if(mode==='play'&&e.type==='pointerup'&&['stick','brake','strike'].includes(q.cmd))advance()
+ release31(e.pointerId)
+ if(e.type!=='pointerup'||q.fired||['look','stick','brake','strike'].includes(q.cmd))return
+ let b=q.el.getBoundingClientRect()
+ if(e.clientX>=b.left-6&&e.clientX<=b.right+6&&e.clientY>=b.top-6&&e.clientY<=b.bottom+6)hit31(q.cmd)
+}
+function label31(k,t){
+ let b=$('deck31').querySelector('[data-key31="'+k+'"]')
+ if(b&&b.lastElementChild.textContent!==t){b.lastElementChild.textContent=t;b.setAttribute('aria-label',t)}
+}
+function write31(id,text){let el=$(id);if(el.textContent!==text)el.textContent=text}
+function readout31(){
+ if(scheme31==='pc'||mode!=='play'||!$('touchUi31'))return
+ const role=roleNow31(),foot=role==='foot',truck=role==='road',roof=role==='roof'
+ write31('day31','D'+String(S.day).padStart(2,'0')+'  '+phase()+' · '+wd[0])
+ write31('life31','生命 '+Math.ceil(S.hp)+'   '+(foot?'体力 '+Math.ceil(S.stamina):air+'°C'))
+ let car=foot&&nearCar30(),nearby=foot&&urban26(S)&&closest26()
+ let bad=S.attack||holder24()||S.infect||S.tip.side||S.raid||S.trace>.85
+ $('info31').classList.toggle('risk31',!!bad)
+ let marker=$('compass').querySelector('b')?.textContent||areaName()
+ let msg=$('action').style.display==='none'?'':$('action').textContent.trim()
+ let warn=$('status').querySelector('.red')?.textContent||''
+ let j=S.job,context=j?j.label+' · '+Math.ceil(j.left)+' 秒':holder24()?'被抓住，快点挣脱':S.tip.side?'车辆倾覆 · 停稳后扶正':S.attack?'车窗遇袭 · 更多 → 紧急撤离':S.raid?'遭遇拦截 · 更多 → 交涉':warn||''
+ if(!context&&foot){
+  if(car)context=car.empty?'只剩车架':D(S,car)>18?'卡车需在 18 米内才能搬运':'路边车辆 · 分别检查门和机舱'
+  else if(resident28(roomAt27()))context='发现幸存者 · 点招募'
+  else if(nearby)context=nearby.name+' · '+(empty26(nearby)?'已搜空':'点搜查')
+  else if(roomAt27())context='靠近货架，点搜查'
+  else if(msg)context=msg
+ }
+ if(!context&&truck)context=msg||$('task').querySelector('.tag')?.textContent||areaName()
+ if(!context&&S.inside)context=roof?'车顶 · 滑动观察四周':'后厢 · 点设备或进入更多'
+ let compact=hint31(context,foot).replace(/\bU\s*/g,'车队 ').replace(/\bM\s*/g,'地图 ')
+ marker=marker.replace(/(水坝聚落|临江旧城)\s*[0-9.]+\s*km(\s+[0-9.]+\s*k?m)$/,'前往$1的路口$2')
+ write31('nav31',marker)
+ write31('context31',compact)
+ $('context31').classList.toggle('warn31',!!bad)
+ $('context31').classList.toggle('busy31',!!j)
+ if(j)$('context31').style.setProperty('--done',Math.min(100,100-100*j.left/j.time)+'%')
+ let speed=Math.round(Math.abs(S.v)*3.6)
+ write31('velocity31',truck?(S.v<-.1?'R ':'')+speed:roof?'车顶':'后厢')
+ write31('unit31',truck?'km/h · '+(S.mode===1?(boost30()?'双机':'柴油'):S.mode===2?'电驱':'驻车'):'移动基地')
+ write31('stock31',fmt(S.f,1)+' L  /  '+fmt(battery(S),1)+' kWh')
+ label31('KeyG',j?'中止':roof?'部署':foot?'搜查':S.inside?'使用':S.tip.side?'扶正':nearest?.kind==='pump'&&D(nearest,S)<15?'油电':'作业')
+ if(!foot)$('aim31').hidden=true
+ if(foot){
+  let gun=S.tool==='gun',friend=!!resident28(roomAt27())
+  if(!gun&&aimLock31){drag=false;aimLock31=false}
+  let hit=$('deck31').querySelector('[data-key31="strike"]')
+  if(hit&&hit.dataset.armed!==S.tool){
+   hit.dataset.armed=S.tool;hit.innerHTML=glyph31(gun?'aim':'hit')+'<span></span>'
+  }
+  label31('strike',gun?'射击 '+S.rounds:'挥斧')
+  label31('assist',gun?(S.reload?'装填中':'换弹'):'照明')
+  label31('KeyC',holder24()?'挣脱':'推击')
+  $('aim31').hidden=!gun&&!friend
+  $('aim31').textContent=gun?(aimLock31?'松瞄':'瞄准'):'招募'
+ }
+}
+function installTouch31(){
+ let deck=document.createElement('div');deck.id='touchUi31';deck.hidden=true
+ deck.innerHTML='<div id="bar31"><div id="info31"><b id="day31"></b><small id="life31"></small></div><div id="navBox31"><b id="nav31"></b><small id="context31"></small></div><div id="barKeys31">'+
+ key31('KeyM','地图','map')+key31('KeyE','背包','bag')+key31('KeyV','视角','view')+key31('more','更多','more')+key31('Escape','暂停','pause')+
+ '</div></div><div id="stick31" data-key31="stick" role="slider" aria-label="移动摇杆"><i class="comp31"></i><b id="nub31"></b><small id="sticklabel31"></small></div><div id="meter31"><strong id="velocity31"></strong><span id="unit31"></span><small id="stock31"></small></div><div id="deck31"></div><button hidden id="aim31" data-key31="aim">瞄准</button>'
+ document.body.insertBefore(deck,$('cover'))
+ let back=document.createElement('button');back.id='rescue31';back.hidden=true;back.textContent='触屏';back.onclick=()=>{seenFinger31=true;setMode31('auto');syncTouch31()};document.body.appendChild(back)
+ setDevice31(true)
+ for(let [name,handler] of Object.entries({pointerdown:fingerStart31,pointermove:fingerMove31,pointerup:fingerEnd31,pointercancel:fingerEnd31,lostpointercapture:fingerEnd31}))window.addEventListener(name,handler,{capture:true,passive:false})
+ // A tap may open a menu under the finger. Do not replay it as a mouse click there.
+ addEventListener('touchstart',e=>{
+  if(scheme31!=='pc'&&e.cancelable&&[...e.changedTouches].some(t=>t.target.closest?.('[data-key31],#world')))e.preventDefault()
+ },{capture:true,passive:false})
+ addEventListener('blur',dropTouch31)
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)dropTouch31()})
+ addEventListener('resize',()=>{dropTouch31();setDevice31();if(editing())redraw20=true})
+ addEventListener('contextmenu',e=>{if(usingTouch31()&&e.target.closest('#touchUi31,#hud,#world'))e.preventDefault()})
+}
+function hint31(t,foot=S.onfoot){
+ if(!t||typeof t!=='string')return t
+ if(t.startsWith('V 切换人称　·　右键'))return '左摇杆走跑　·　滑动转身　·　轻点下方换装备'
+ if(t.startsWith('N 布置车厢'))return '摇杆在后厢移动　·　点布置摆放家具'
+ if(t.startsWith('车顶　·　WASD'))return '摇杆移动　·　滑动观察　·　点部署安装设备'
+ if(t.startsWith('E 实时背包'))return '左摇杆驾驶　·　右侧刹车　·　停车后点作业'
+ if(t.includes('废罐需开阀'))return '下车靠近红色手阀，点搜查开阀，回车点作业'
+ return t.replace(/再按 G 可中断/g,'点「中止」可取消').replace(/(?:按\s*)?Shift\s*\+\s*G/g,'更多 → 切换作业')
+  .replace(/右键拖动转身/g,'滑动转身').replace(/A \/ D 侧移/g,'摇杆侧移').replace(/左键/g,foot&&S.tool==='gun'?'射击键':'挥斧键')
+  .replace(/(?:按\s*)?\bF\s*(?:回到驾驶室|回车)/g,'点上车').replace(/按 F\b/g,'点上车').replace(/\bF\s*下车/g,'下车')
+  .replace(/按住 W/g,'前推摇杆').replace(/(?:按\s*)?\bG\s*/g,foot?'点搜查 ':S.inside?'点使用 ':'点作业 ')
+  .replace(/\bB\s*回驾驶室/g,'点驾驶室').replace(/\bR\s*换弹/g,'点换弹').replace(/按 C/g,'点挣脱')
+  .replace(/(?:按\s*)?\bE\s*→?\s*卸货/g,'更多 → 卸货').replace(/按 E/g,'点背包').replace(/按 M/g,'点地图')
+  .replace(/按 Esc/g,'点暂停').replace(/按 Tab/g,'点更多 → 移动基地').replace(/按 F3/g,'点更多 → 车辆工程')
+  .replace(/空格/g,foot||S.inside?'跳跃':'刹车').replace(/按刹车/g,'按住刹车').replace(/长按住刹车/g,'长按刹车').trim()
+}
 function isSoft(){let cv=document.createElement('canvas'),gl=cv.getContext('webgl2')||cv.getContext('webgl');if(!gl){document.getElementById('error').textContent='需要 WebGL，请使用开启硬件加速的桌面浏览器。';return true}let ext=gl.getExtension('WEBGL_debug_renderer_info'),is=ext&&/swiftshader|llvmpipe|software/i.test(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL));gl.getExtension('WEBGL_lose_context')?.loseContext();return !!is}
-const soft=isSoft()
+const soft=isSoft()||usingTouch31()
 const $=id=>document.getElementById(id),T=THREE,pi=Math.PI,sin=Math.sin,cos=Math.cos,V=(...a)=>new T.Vector3(...a)
 const canvas=$('world'), renderer=new T.WebGLRenderer({canvas,antialias:!soft,powerPreference:'high-performance'})
 const scene=new T.Scene(),camera=new T.PerspectiveCamera(56,1,.06,1550),hemi=new T.HemisphereLight(0xfff0db,0x6f6257,1.55),keyLight=new T.DirectionalLight(0xffdfaf,2.65)
 scene.add(hemi,keyLight,keyLight.target);scene.fog=new T.FogExp2(0xc8b9a3,.0037)
 renderer.shadowMap.enabled=!soft;renderer.shadowMap.type=T.PCFSoftShadowMap
 keyLight.castShadow=true;Object.assign(keyLight.shadow.camera,{left:-22,right:22,top:22,bottom:-22,near:1,far:155});keyLight.shadow.mapSize.set(1024,1024);keyLight.shadow.normalBias=.025;keyLight.shadow.bias=-.00025
-let quality=soft?.72:1
-function resize(){renderer.setPixelRatio(Math.min(devicePixelRatio,quality));renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix()}
+let quality=usingTouch31()?.94:soft?.72:1
+function resize(){renderer.setPixelRatio(Math.min(devicePixelRatio,quality,usingTouch31()?Math.sqrt(980000/Math.max(1,innerWidth*innerHeight)):2));renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix()}
 onresize=()=>{resize();frame=0};resize()
 function rng(seed){return ()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296)}
 let rand=rng(573),pick=a=>a[Math.floor(rand()*a.length)]
@@ -3835,7 +4313,7 @@ function hopPose30(u){
 }
 function deckTravel30(dt){
  let a=S.ops28,m=bodyState23(),active=mode==='play'&&!S.job
- let ix=active?(+!!keys.KeyD-+!!keys.KeyA):0,iz=active?(+!!keys.KeyS-+!!keys.KeyW):0
+ let ix=active?(+(keys.KeyD||0)-+(keys.KeyA||0)):0,iz=active?(+(keys.KeyS||0)-+(keys.KeyW||0)):0
  orbit+=dt*1.8*(+!!keys.ArrowRight-+!!keys.ArrowLeft)
  pitch=clamp(pitch+dt*1.6*(+!!keys.ArrowDown-+!!keys.ArrowUp),-1.16,1.24)
  let speed=(keys.ShiftLeft||keys.ShiftRight?2.28:1.47)/Math.max(1,Math.hypot(ix,iz)),angle=orbit
@@ -4950,7 +5428,7 @@ function near(){
  if(S.onfoot){let o=nearest;let target=urban26(S)&&street26.find(q=>q.id===S.story26.mark);if(target){goal=target;return}if(o&&['pump','tank'].includes(o.kind)&&!S.done['valve'+o.id]&&D(o,S)<26)goal={x:o.x+Math.sign(o.x)*7,z:o.z+6,name:'红色手阀'};else goal={x:S.x,z:S.z,name:'返回驾驶室'}}
 }
 function message(t){S.log.unshift('D'+S.day+' '+phase()+'　'+t);S.log=S.log.slice(0,18);toast(t)}
-function toast(t){$('toast').textContent=t;$('toast').style.display='block';notice=performance.now()+3500}
+function toast(t){$('toast').textContent=typeof hint31==='function'&&usingTouch31()?hint31(t):t;$('toast').style.display='block';notice=performance.now()+3500}
 function power(m){
  if(S.tip.side)return toast("车辆倾覆，停稳按 G 扶正")
  if(S.inside||S.onfoot||S.job||S.wing>0||S.fold)return toast('先回到车内，完成作业并收回翼板')
@@ -5111,8 +5589,8 @@ function tick(dt){
  travel23(dt)
  }else if(S.onfoot)travel23(dt)
  if(S.wing>0||S.fold){S.wing=clamp(S.wing+dt*(S.fold?1/45:-1/35),0,1);S.mode=0}
- let gas=S.exitDelay||S.onfoot||S.job||S.inside?0:+!!(keys.KeyW||keys.ArrowUp)-+!!(keys.KeyS||keys.ArrowDown)
- let steer=S.onfoot||S.inside?0:+!!(keys.KeyD||keys.ArrowRight)-+!!(keys.KeyA||keys.ArrowLeft)
+ let gas=S.exitDelay||S.onfoot||S.job||S.inside?0:+(keys.KeyW||keys.ArrowUp||0)-+(keys.KeyS||keys.ArrowDown||0)
+ let steer=S.onfoot||S.inside?0:+(keys.KeyD||keys.ArrowRight||0)-+(keys.KeyA||keys.ArrowLeft||0)
  let brake=+!!(keys.Space&&!S.onfoot&&!S.inside||S.exitDelay)
  if((keys.ShiftLeft||keys.ShiftRight)&&!S.onfoot&&!S.inside&&!S.job){
   steer*=.39;gas*=.53;if(brake&&!gas)brake=.42
@@ -8691,7 +9169,7 @@ function kitDesc(b){
 }
 function kitCell(i,small=false){
  let b=S.slots[i],name=b?kitInfo[b.k][0]:'空位',active=b?.k===S.tool
- return '<button aria-label="'+(i+1)+' '+name+'" class="kitCell '+(active?'armed ':'')+(!small&&i===chosen?'picked':'')+'" '+(small?'onclick="quickPick('+i+')"':'data-slot="'+i+'" draggable="'+!!b+'"')+'><i>'+(i<4?i+1:'')+'</i>'+
+ return '<button aria-label="'+(i+1)+' '+name+'" class="kitCell '+(active?'armed ':'')+(!small&&i===chosen?'picked':'')+'" '+(small?'onclick="quickPick('+i+')"':'data-slot="'+i+'" draggable="'+(!!b&&!usingTouch31())+'"')+'><i>'+(i<4?i+1:'')+'</i>'+
  (b?itemArt(b.k)+'<em>'+(kitInfo[b.k][2]===1?(active?'◆':''):b.n)+'</em>'+(small?'<span>'+(b.k==='gun'?S.rounds+' / '+holdCount('ammo'):b.k==='axe'?'斧 '+S.edge:name)+'</span>':'<span>'+name+'</span>')+(kitInfo[b.k][2]===1?'<s style="width:'+(b.k==='axe'?S.edge/48:S.gunLife/36)*100+'%"></s>':''):'<b>＋</b>')+'</button>'
 }
 function quickPick(i){
@@ -8712,7 +9190,7 @@ function beltHUD(){
  root.innerHTML=[0,1,2,3].map(i=>kitCell(i,true)).join('')+'<button class="bagKey" onclick="openBag()">E<small>背包</small></button>'
 }
 function freezeKit(t){
- resetLook22();mode='panel';tab=t;keys={};drag=false;woodHeld=false;walkingTo=-1
+ resetLook22();mode='panel';tab=t;keys={};drag=false;woodHeld=false;walkingTo=-1;dropTouch31()
  $('toast').style.display='none';$('cover').style.display='flex';$('box').scrollTop=0
 }
 function openBag(){
@@ -8725,7 +9203,7 @@ function bagStep(i,single){
  }else{
   if(moveSlot(chosen,i,single)){if(!single||!S.slots[chosen])chosen=-1;save()}
   else if(!single)chosen=i
-  else return toast('右键只能放进空格或未满的同类格')
+  else return toast('单件只能放进空格或未满的同类格')
  }
  drawBag()
 }
@@ -8749,25 +9227,31 @@ function drawBag(){
  let controls=b?'<strong>'+kitInfo[k][0]+'　<small>'+kitDesc(b)+'</small></strong><p>'+desc[k]+'</p>'+
  (held||['med','food'].includes(k)?btn(held?'装备':'使用 1 件',"bagAction('use')",true):'')+
  (!held&&docked?btn('存入车厢',"bagAction('store')")+btn('存 1 件',"bagAction('store',null,true)"):''):'<strong>选择一件物品</strong><p>拖动或依次点击两格来移动、交换或堆叠。选中后右键另一格，只放 1 件。</p>'
- $('box').innerHTML='<section id="bag19"><header><div><small>野外装备　 /　 01</small><h2>随身背包</h2></div><div class="bagLoad">'+used+'/8 格　载物 '+fmt(kg,1)+'/60 kg'+meterBar(kg,60,true)+'</div>'+btn('关闭　E','closePanel()')+'</header><div id="kitPulse"></div><div class="bagCols"><div><h4>收纳层　<span>每格至多 4 件</span></h4><div class="itemGrid">'+[4,5,6,7].map(i=>kitCell(i)).join('')+'</div><h4>快捷栏　<span>徒步按 1 – 4</span></h4><div class="itemGrid">'+[0,1,2,3].map(i=>kitCell(i)).join('')+'</div><div class="itemDetail">'+controls+'</div></div><aside><h4>车厢库存　<span>'+(docked?'可存取':S.onfoot?'F 回车后存取':'作业中')+'</span></h4>'+
+ $('box').innerHTML='<section id="bag19"><header><div><small>野外装备　 /　 01</small><h2>随身背包</h2></div><div class="bagLoad">'+used+'/8 格　载物 '+fmt(kg,1)+'/60 kg'+meterBar(kg,60,true)+'</div>'+btn('关闭　E','closePanel()')+'</header><div id="kitPulse"></div><div class="bagCols"><div><h4>收纳层　<span>每格至多 4 件</span>'+(usingTouch31()?btn(split31?'单件模式':'整叠模式','split31=!split31;drawBag()',split31):'')+'</h4><div class="itemGrid">'+[4,5,6,7].map(i=>kitCell(i)).join('')+'</div><h4>快捷栏　<span>徒步按 1 – 4</span></h4><div class="itemGrid">'+[0,1,2,3].map(i=>kitCell(i)).join('')+'</div><div class="itemDetail">'+controls+'</div></div><aside><h4>车厢库存　<span>'+(docked?'可存取':S.onfoot?'F 回车后存取':'作业中')+'</span></h4>'+
  ['ammo','rawWood','planks','bits','food','med',...(S.story26?['filter26','tin26','raw','probe28']:[])].map(id=>'<button class="lockerLine" data-store="'+id+'" '+(!docked||!binCount(id)?'disabled':'')+'>'+itemArt(id)+'<span>'+kitInfo[id][0]+'</span><b>'+binCount(id)+'</b><i>取出</i></button>').join('')+
  '<p>'+(docked?'左键取最多 4 件，右键取 1 件。冷藏口粮需在车内食用。':'回车自动存入材料和补给。随身备弹保留，库存满时余物留在包中。')+'</p>'+(docked?btn('背包存入车厢',"bagAction('empty')"):'')+'</aside></div><footer><span>选中后按 1–4 绑定　·　随身备弹 '+holdCount('ammo')+' 发</span><div>'+(!S.onfoot?btn('卸货 / 取回',"panel('cargo')",true):'')+(S.inside?btn('布置 N','layoutBegin()'):'')+btn('合并同类 R','tidyBag();chosen=-1;save();drawBag()')+'</div></footer></section>'
+ if(usingTouch31()){
+  let bag=$('bag19')
+  const copy={'关闭　E':'关闭','左键取最多 4 件，右键取 1 件。':'点库存取出，单件模式每次只取 1 件。','右键另一格，只放 1 件':'点目标格，可切换单件模式','拖动或依次点击两格来移动、交换或堆叠。选中后点目标格，可切换单件模式。':'依次轻点两个格子来转移物品。点上方模式按钮，可切换整叠或单件。','选中后按 1–4 绑定':'轻点两格可交换','徒步按 1 – 4':'徒步时点选','F 回车后存取':'上车后存取','布置 N':'布置','合并同类 R':'合并同类','B 进入车厢，N 选择空地':'点后厢，再点布置，选择空地'}
+  let walker=document.createTreeWalker(bag,NodeFilter.SHOW_TEXT),node
+  while((node=walker.nextNode()))for(let [k,t] of Object.entries(copy))if(node.nodeValue.includes(k))node.nodeValue=node.nodeValue.replace(k,t)
+ }
  pocketPulse()
  for(let el of document.querySelectorAll('[data-slot]')){
   let i=Number(el.dataset.slot)
   el.onclick=e=>{
    if(e.shiftKey&&docked&&S.slots[i]){chosen=i;bagAction('store');return}
-   bagStep(i,false)
+   bagStep(i,split31)
   }
   el.oncontextmenu=e=>{e.preventDefault();bagStep(i,true)}
   el.ondragstart=e=>{fromSlot=i;e.dataTransfer.setData('text/plain',String(i));e.dataTransfer.effectAllowed='move'}
   el.ondragover=e=>{e.preventDefault();el.classList.add('target')}
   el.ondragleave=()=>el.classList.remove('target')
-  el.ondrop=e=>{e.preventDefault();if(fromSlot>=0){chosen=fromSlot;fromSlot=-1;bagStep(i,false)}}
+  el.ondrop=e=>{e.preventDefault();if(fromSlot>=0){chosen=fromSlot;fromSlot=-1;bagStep(i,split31)}}
   el.ondragend=()=>fromSlot=-1
  }
  for(let el of document.querySelectorAll('[data-store]')){
-  el.onclick=()=>bagAction('take',el.dataset.store)
+  el.onclick=()=>bagAction('take',el.dataset.store,split31)
   el.oncontextmenu=e=>{e.preventDefault();bagAction('take',el.dataset.store,true)}
  }
 }
@@ -8946,7 +9430,7 @@ function syncFurnish(){
 }
 function newWalk(dt){
  if(mode!=='play')return
- let f=+!!keys.KeyS-+!!keys.KeyW,h=+!!keys.KeyD-+!!keys.KeyA
+ let f=+(keys.KeyS||0)-+(keys.KeyW||0),h=+(keys.KeyD||0)-+(keys.KeyA||0)
  if(f||h){walkingTo=-1;waypoints=[]}
  orbit+=h*dt*1.85
  if(walkingTo>=0){
@@ -9113,6 +9597,7 @@ function layoutPreview(){
  let hint=$('placeHint')
  if(hint){
   hint.textContent=o?prep.problem||(o.top?'桌面':'地板')+'　·　'+o.x.toFixed(2)+' / '+o.z.toFixed(2)+' m　·　左键放下':'点选或拖动模型　·　R 旋转　·　右键取消选中'
+  if(usingTouch31())hint.textContent=o?hint.textContent.replace('左键放下','点地板放下'):'选中家具后，轻点地板放下，或拖动已摆好的物品'
   hint.classList.toggle('invalid',!!(o&&prep.problem))
  }
  redraw20=true
@@ -9203,7 +9688,7 @@ function drawLayout(){
  let stock=cabinKinds.map(k=>'<button class="stock20" onclick="layoutPick(-1,\''+k+'\')" '+(floorStock(list,k)<1||list.length>=24?'disabled':'')+'>'+itemArt(k)+layoutTitle(k)+'<b>'+floorStock(list,k)+'</b></button>').join('')
  let active=cur?'<h4>'+layoutTitle(cur.k)+'　·　'+cur.r*90+'°</h4>'+btn('旋转 R','layoutTurn()')+(i>=0?btn(cabinKinds.includes(cur.k)?'收入仓库':'临时移开','layoutRemove()'):'')+btn('放弃选择','layoutCancel()'):'<p>选家具后移到地板，绿色可放。已造家具可自由挪动，拆下的净水器退入仓库。</p>'
  editorShell('车厢布置','剖面视图　·　已暂停','<div class="fore20">车头　▶</div>','<div id="placeHint" class="tip20"></div>',
- '<small>01　/　家具</small><div class="pair20">'+rows+'</div><small>02　/　车厢库存</small><div class="stockGrid20">'+stock+'</div><div id="sel20">'+active+'</div><p>以 5 cm 为步长，按住 Alt 微调至 1 cm。前后门之间需要留出通道。</p><div class="edBottom">'+btn('撤销 Z','layoutUndo()')+btn('取消 Esc','closePanel()')+'<button class="go" id="commitDeck" onclick="layoutSave()">保存布局</button></div>')
+ '<small>01　/　家具</small><div class="pair20">'+rows+'</div><small>02　/　车厢库存</small><div class="stockGrid20">'+stock+'</div><div id="sel20">'+active+'</div><p>以 5 cm 为步长，'+(usingTouch31()?'点「旋转」调整方向。':'按住 Alt 微调至 1 cm。')+'前后门之间需要留出通道。</p><div class="edBottom">'+btn('撤销 Z','layoutUndo()')+btn('取消 Esc','closePanel()')+'<button class="go" id="commitDeck" onclick="layoutSave()">保存布局</button></div>')
  layoutPreview()
 }
 // Socket bounds in vehicle coordinates, with click zones on the actual hull.
@@ -9588,9 +10073,9 @@ function scanSlot(slot){
   localStorage.setItem(key,JSON.stringify(s))
   return '已接续 V'+(v/10).toFixed(1)+' 进度　·　第 '+s.day+' 天　·　旧档保留'
  }
- return '有旧进度？在旧版按 Esc 导出 JSON，在这里导入。'
+ return '换设备时，先在旧版暂停并导出 JSON，再在这里导入。'
 }
-// Single independent checkpoint before V3.0 first writes into the main slot.
+// Single independent checkpoint before V3.1 first writes into the main slot.
 // Never rewrite this copy when an autosave, new game or trial begins.
 function keepOriginal23(raw){
  if(!raw||localStorage.getItem('ic-30-origin')||localStorage.getItem('ic-30-created'))return
@@ -9642,7 +10127,7 @@ function restoreBackup21(){
 async function acceptArchive(file){
  let data
  let raw
- try{raw=await file.text();data=checkedSave(raw)}catch{return toast('文件无效。请导入 V0.5 至 V3.0 导出的 JSON 存档。')}
+ try{raw=await file.text();data=checkedSave(raw)}catch{return toast('文件无效。请导入 V0.5 至 V3.1 导出的 JSON 存档。')}
  if(read('ic-main')&&!confirm('导入第 '+data.day+' 天的进度？将保留一份当前主旅程备份。'))return
  try{keepOriginal23(raw)}catch{}
  backupSlot();versionKey='ic-main';start(data)
@@ -11372,7 +11857,7 @@ function stopBone25(p,k,old,b,ground,r){
 }
 function opening26(){
  frame=0;freezeKit('radio26')
- $('box').innerHTML='<section id="radio26"><div class="tag">临江旧城　 /　紧急广播　 07</div><h2>最后一班渡船</h2><p>昨天，河水漫过隔离墙。自来水停了，撤离的人把钥匙留在了门上。你赶到码头时，最后一班渡船已经开走。</p><blockquote>“哥，听得见吗？我跟船到了水坝。我在南门等你。爸的车还在榆树巷，钥匙就在遮阳板里。”<br><small>—— 小满的录音，反复播放</small></blockquote><p>三天后，城北封锁线就会失守。对街五金店有人在等救援。先把家里的净水器拆下来，再去对街找材料。沿主街向北，出城上国道。</p><div class="note26">F 下车　·　左侧住宅，右侧五金店<br>G 开门　店内 G 取物　/　Y 招募　/　U 分工　 /　 M 查门牌</div>'+btn('接收坐标　　Enter　→','accept26()',true)+'</section>'
+ $('box').innerHTML='<section id="radio26"><div class="tag">临江旧城　 /　紧急广播　 07</div><h2>最后一班渡船</h2><p>昨天，河水漫过隔离墙。自来水停了，撤离的人把钥匙留在了门上。你赶到码头时，最后一班渡船已经开走。</p><blockquote>“哥，听得见吗？我跟船到了水坝。我在南门等你。爸的车还在榆树巷，钥匙就在遮阳板里。”<br><small>—— 小满的录音，反复播放</small></blockquote><p>三天后，城北封锁线就会失守。对街五金店有人在等救援。先把家里的净水器拆下来，再去对街找材料。沿主街向北，出城上国道。</p><div class="note26">'+(usingTouch31()?'点「下车」，向前推左摇杆走到左侧住宅，点「搜查」开门取物。<br>在画面空白处滑动转身，去对街的五金店找幸存者。':'F 下车　·　左侧住宅，右侧五金店<br>G 开门　店内 G 取物　/　Y 招募　/　U 分工　 /　 M 查门牌')+'</div>'+btn(usingTouch31()?'接收坐标　→':'接收坐标　　Enter　→','accept26()',true)+'</section>'
 }
 function accept26(){
  if(mode!=='panel'||tab!=='radio26')return
@@ -11965,12 +12450,12 @@ function use(k){
  case 'pulse':S.pulse=!S.pulse;S.eco=false;break
  case 'eco':S.eco=!S.eco;break
  case 'audio':sound=!sound;break
- case 'low':quality=quality===1?.67:1;renderer.shadowMap.enabled=quality===1;resize();break
+ case 'low':quality=usingTouch31()?(quality>.7?.65:.94):quality===1?.67:1;renderer.shadowMap.enabled=!usingTouch31()&&quality===1;resize();break
  }
  if(mode==='panel')panel(tab);else toast('发电设定 '+S.gen+' kW　独立机 '+(S.aux?'开':'关')+'　供暖 '+S.heat+' kW')
 }
 function setAim(i){S.aim=pois[i].id;closePanel();near()}
-function closePanel(){mouse20=null;if(mode!=='panel')return;if($('work20'))$('box').replaceChildren();mode='play';$('cover').style.display='none';keys={};last=performance.now()}
+function closePanel(){mouse20=null;dropTouch31();if(mode!=='panel')return;if($('work20'))$('box').replaceChildren();mode='play';$('cover').style.display='none';keys={};last=performance.now()}
 function panel(t){
  if(mode==='menu'&&t!=='guide')return
  let intro=mode==='menu'
@@ -12025,10 +12510,16 @@ function panel(t){
  q+=card('装卸记录',bayReport()+laneReport())
  q+=card('行车日志',S.log.map(t=>'<p>'+esc(t)+'</p>').join('')||'暂无事件')
  q+=card('本昼夜',num('牵引用油',fmt(S.meter.drive,3),' L')+num('主机 / 独立机用油',fmt(S.meter.gfuel,3)+' / '+fmt(S.meter.afuel,3),' L')+num('光伏 / 机发',fmt(S.meter.pv,3)+' / '+fmt(S.meter.gen+S.meter.aux,3),' kWh')+num('充电损耗',fmt(S.meter.lost,3),' kWh'))
+ }else if(t==='guide'&&usingTouch31()){
+ q+=card('触屏驾驶与步行',touchGuide31())
+ q+=card('第一趟搜查','<p>停车下车，向车头方向走约 14 米，靠近左侧的旧车点搜查。车门和引擎盖可以分开检查。卡车停在 18 米内才能吊装发动机。</p><p>搜商铺先点搜查开门，再走到货架前点搜查。回车后点后厢、布置，在空地摆放家具。点上车顶可以部署设备。</p>')
+ q+=card('随身装备与战斗','<p>点背包，依次轻点两个格子转移物品，点模式按钮切换整叠或单件。下方四格对应徒步快捷栏。</p><p>持枪点瞄准，滑动画面微调方向，点射击开火。持斧按住挥斧键可连续砍树。感染者扑来时侧移或推击，被抓后点挣脱。</p>')
+ q+=card('能源与存档','<p>在加油站 15 米内刹停，点油电。点动力可在已安装的动力系统间切换。更多菜单可管理光伏、车辆工程、供暖与车队。</p><p>背包、地图与更多菜单里时间继续流动。点右上角暂停可切换操控或导出进度。换设备后在首页导入。</p>')
  }else if(t==='guide'){
  q+=card('徒步操作　/　V 切换人称','<p>F 下车，V 切换第一和第三人称。按住 Shift 向前跑，Q 切换左肩和右肩，K 摘戴面罩。首页「角色演练」交战前按 J 可近看每个角色。徒步第三人称按住 Alt + 鼠标右键拖动，可绕到人物正面，松开回到肩后。鼠标中键拖动也可以环视。</p><p>右键转向，持枪时按住稳瞄。驾驶、徒步和后车厢分别切换。B 进后舱，V 从上方查看自己。</p>')
  q+=card('突围　/　推击与翻滚','<p>按 C 推开正面最多两名感染者，消耗 14 体力。被抓时 C 改为挣脱，消耗 18 体力。W、A、S、D 配合 X 向指定方向翻滚，单按 X 向前。翻滚消耗 26 至 32 点体力，负重越大距离越短。墙、车辆和人群都会阻挡翻滚，不能免伤。</p>')
  q+=card('徒步遇袭　/　C 挣脱','<p>扑来前横移或反击。被抓后白天还有 1.05 秒，夜间 0.82 秒。按 C 消耗 18 体力推开，背包打开时也有效。转向抓住你的感染者，击中同样能挣脱。被咬损失 12 生命，首次咬伤会引发感染。回车后用医疗箱处理。</p>')
+
  if(S.story26)q+=card('拆车与车顶　/　F3','<p>下车按 G 搜车门和机舱。卡车停在 18 米内，才能用绞盘吊走发动机。回车按 F3 拆解、换装或研究光伏。</p><p>左键攻击，空格跳跃。B 进后厢，O 上梯。车顶 WASD 走动，V 切换视角。</p>')
  if(S.story26)q+=card('守夜归途　/　U','<p>停车按 U 安排守夜和代驾。选择沿途物资后开往下一站，司机会在对应的公路补给点停车。按 G 装载，再按 U 出发。</p><p>护卫在 87% 踪迹或 24 米内有感染者靠近时叫醒你。单人为 96% 或 10 米。没有护卫时请留意夜间电耗。</p><p>后厢按 O 登梯。机枪近防和驻车模式均在时速超过 16 公里时停火。按 E 把子弹存入车内。</p>')
  q+=card('轮上营地　/　15 分钟一昼夜',woodsGuide())
@@ -12053,14 +12544,14 @@ function panel(t){
  q+=card('第一趟','<p>新旅程按 F 下车。按 G 开门，走进首层，靠近货架和设备按 G 搜索。F 回车后按 B、N，在空厢内布置工作台、卧铺与净水器。W 默认启动柴油。柴油噪音会引来尸群。</p><p>旧加油站旁 15 米内刹停，按 G 抽油。废弃油罐需先 F 下车，按 G 开红阀，再回车抽油。先关柴油，白天抽油声域 16 米。北边铁路掩体可整备，第一晚前向北撤离。天黑后别在油站久留。</p><p>按 Tab 查看电量和供暖。掩体遮光，预留 0.305 度电。灰潮会穿过掩体，向北移动。Tab 查看滤芯，M 查看区域。</p>')
  }else{
  save();q+=card(['ic-30-split','ic-30-grip','ic-30-cast','ic-30-fit','ic-30-road','ic-30-frost','ic-30-yard','ic-30-run','ic-30-valve','ic-30-wind','ic-30-hose','ic-30-basket','ic-30-cross'].includes(versionKey)?'独立演练 · 重开前请导出':versionKey==='ic-30-siege'?'围车演练 · 重开前请导出':versionKey==='ic-30-echo'?'涵洞试驾 · 重开前请导出':versionKey==='ic-north'?'保存北线体验':versionKey==='ic-30-wet'?'暴雨试驾 · 重开前请导出':'保存主旅程','<p>每 30 秒和作业完成时自动保存。新版优先续用同一浏览器可见的本地档。换设备或浏览器前请导出 JSON。</p>'+btn('导出存档','exportSave()')+btn('读取文件',"$('importer').click()")+(read('ic-main-backup')?btn('恢复上一份主旅程','restoreBackup21()'):'')+(read('ic-30-origin')?btn('导出升级前备份','exportOriginal23()'):'')+btn('重新开始','fresh()'))
- q+=card('本地设置','<p>夜间亮度　/　按 H 使用车灯</p>'+['原版','微亮','明亮'].map((n,i)=>btn(n,'setNight21('+i+')',i===moonLevel)).join('')+'<p>画面与声音</p>'+u(quality===1?'切换至省电':'恢复标准画质','low')+u(sound?'静音':'开声音','audio'))
- q+=inputCard()
+ q+=card('本地设置','<p>夜间亮度　/　'+(usingTouch31()?'驾驶时点车灯':'按 H 使用车灯')+'</p>'+['原版','微亮','明亮'].map((n,i)=>btn(n,'setNight21('+i+')',i===moonLevel)).join('')+'<p>画面与声音</p>'+u((usingTouch31()?quality>.7:quality===1)?'切换至省电':'恢复标准画质','low')+u(sound?'静音':'开声音','audio'))
+ q+=card('操控方式',selectMode31()+touchGuide31())+inputCard()
  q+=card('北线行动','<p>生存十昼夜后可继续行驶。每个昼夜 15 现实分钟，白天 10 分钟，夜晚 5 分钟，新旅程可睡到黎明。暂停不会消耗物资。</p>'+btn('返回首页','home()'))
  }
- $('cover').style.display='flex';$('box').innerHTML='<div class="line"><h2>'+(t==='dam'?'水坝聚落':tabs[t])+'</h2>'+btn(intro?'关闭':'返回游戏　Esc',intro?"$('cover').style.display='none'":'closePanel()',true)+'</div>'+(intro?'':'<div class="tabs">'+Object.entries(tabs).map(([k,v])=>btn(v,"panel('"+k+"')",t===k)).join('')+'</div>')+'<div id="sync"></div>'+(t==='repair'?'<div id="bay"></div>':'')+(t==='map'?dispatcher()+routeGraphic()+dropMap():'')+'<div class="grid">'+q+'</div>';$('box').scrollTop=0;bayStamp='';if(!intro)hud()
+ $('cover').style.display='flex';$('box').innerHTML='<div class="line"><h2>'+(t==='dam'?'水坝聚落':tabs[t])+'</h2>'+btn(intro?'关闭':usingTouch31()?'返回游戏':'返回游戏　Esc',intro?"$('cover').style.display='none'":'closePanel()',true)+'</div>'+(intro?'':'<div class="tabs">'+Object.entries(tabs).map(([k,v])=>btn(v,"panel('"+k+"')",t===k)).join('')+'</div>')+'<div id="sync"></div>'+(t==='repair'?'<div id="bay"></div>':'')+(t==='map'?dispatcher()+routeGraphic()+dropMap():'')+'<div class="grid">'+q+'</div>';$('box').scrollTop=0;bayStamp='';if(!intro)hud()
 }
 function esc(t){return String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')}
-function exportSave(){snapshot();let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='IC30-Day'+S.day+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+function exportSave(){snapshot();let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='IC31-Day'+S.day+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
 function home(){$('lift28').hidden=true;fatal24=null;$('grab24').hidden=true;$('injury24').style.opacity=0;if(portrait23.active)exitPortrait23();frame=0;save();scanProgress();mode='menu';versionKey='ic-main';titleTruck();wd=weather[0];eye=false;$('cover').style.display='none';$('hud').style.display='none';$('menu').style.display='flex';build();menuUI()}
 function titleTruck(){
  S=starter26(206601);S.clock=218
@@ -12129,7 +12620,7 @@ function hud(){
  act=focusTask()||act
  $('action').classList.toggle('serviceProgress',!!S.job&&['maint','salvage'].includes(S.job.id))
  $('action').style.display=act?'block':'none';$('action').innerHTML=act
- dispatchHud();supplyHUD();chaseHUD();fieldHUD();beltHUD();pocketPulse();hud26();hud28();radioHud30();yardHud30()
+ dispatchHud();supplyHUD();chaseHUD();fieldHUD();beltHUD();pocketPulse();hud26();hud28();radioHud30();yardHud30();readout31()
  if(S.regulate&&!S.inside&&!S.onfoot)$('drive').innerHTML+='<small class="green">'+(S.mode===1&&!S.crawl&&!S.manual&&!S.diff&&!S.drive.speedHold?'节油踏板　43 km/h':'节油踏板　待命')+'</small>'
  if(mode==='panel'&&$('chargeLive'))$('chargeLive').innerHTML=regulationReadout()
  if(mode==="panel"&&tab==="repair")refreshBay()
@@ -12155,7 +12646,7 @@ function hud(){
  if(mode==='panel'&&$('filterLive'))$('filterLive').innerHTML=airHUD()
  if(mode==='panel'&&$('sync'))$('sync').textContent=(tab==='pause'||tab==='guide'?'已暂停':'实时运行')+'　'+phase()+'　追踪 '+Math.round(S.trace*100)+'%　电 '+fmt(electric,3)+' 度　柴油 '+fmt(S.f)+' L　材料 '+S.bits+'　总成 '+S.module+'　余载 '+fmt(space(),0)+' kg　'+(S.job?S.job.label+' '+Math.ceil(S.job.left)+'秒':'')+(S.attack?'　车窗遇袭！':'')+(S.exposure>1?'　烟尘暴露 '+fmt(S.exposure,0)+'%':'')
 }
-onkeydown=e=>{
+function command31(e){
  if(mode==='panel'&&tab==='radio26'){if(['Enter','Space','Escape'].includes(e.code)){e.preventDefault();accept26()}return}
  if(!e.repeat)advance()
  let k=e.code
@@ -12225,6 +12716,7 @@ onkeydown=e=>{
  if(k==='KeyT'&&!S.onfoot)navigateCamp()
  for(let [key,val]of Object.entries({KeyP:'wing',KeyZ:'aux',KeyR:'heat',KeyH:'light'}))if(k===key)use(val)
 }
+onkeydown=command31
 onkeyup=e=>{advance();keys[e.code]=false}
 canvas.oncontextmenu=e=>e.preventDefault()
 canvas.onpointerdown=e=>{
@@ -12234,8 +12726,8 @@ canvas.onpointerdown=e=>{
  }
  if(viewSweep22)return
  if(S.onfoot&&mode==='play'&&e.button===2)placeAim(null);if(S.onfoot&&mode==='play'&&e.button===0){advance();if(mode==='play')fieldClick(e);return}drag=true;canvas.setPointerCapture(e.pointerId)}
-onpointerup=e=>{portrait23.drag=false;if(viewSweep22){resetLook22();placeAim(null);return}if(woodHeld&&mode==='play')advance();if(!S.onfoot||e.button===2||e.type==='pointercancel')drag=false;woodHeld=false};onpointercancel=onpointerup
-onpointermove=e=>{if(portrait23.active){if(portrait23.drag){portrait23.yaw+=e.movementX*.008;portrait23.tilt=clamp(portrait23.tilt+e.movementY*.004,-.17,1.14)}return}if(viewSweep22){inspectAngle22-=e.movementX*.008;inspectTilt22=clamp(inspectTilt22+e.movementY*.005,-.24,.96);return}if(S.onfoot&&mode==='play')placeAim(drag?null:e);if(drag&&mode==='play'){if(S.onfoot)S.pa+=e.movementX*(braceAim()?.0027:.005);else orbit+=e.movementX*.005*(eye||S.inside?1:-1);pitch=clamp(pitch+e.movementY*(braceAim()?.0023:.004),S.onfoot||S.inside?-.9:.045,1.22)}}
+onpointerup=e=>{if(e.pointerType==="touch"&&usingTouch31())return;portrait23.drag=false;if(viewSweep22){resetLook22();placeAim(null);return}if(woodHeld&&mode==='play')advance();if(!S.onfoot||e.button===2||e.type==='pointercancel')drag=false;woodHeld=false};onpointercancel=onpointerup
+onpointermove=e=>{if(e.pointerType==="touch"&&usingTouch31())return;if(portrait23.active){if(portrait23.drag){portrait23.yaw+=e.movementX*.008;portrait23.tilt=clamp(portrait23.tilt+e.movementY*.004,-.17,1.14)}return}if(viewSweep22){inspectAngle22-=e.movementX*.008;inspectTilt22=clamp(inspectTilt22+e.movementY*.005,-.24,.96);return}if(S.onfoot&&mode==='play')placeAim(drag?null:e);if(drag&&mode==='play'){if(S.onfoot)S.pa+=e.movementX*(braceAim()?.0027:.005);else orbit+=e.movementX*.005*(eye||S.inside?1:-1);pitch=clamp(pitch+e.movementY*(braceAim()?.0023:.004),S.onfoot||S.inside?-.9:.045,1.22)}}
 canvas.onwheel=e=>{if(mode!=='play')return;
  if(portrait23.active){e.preventDefault();portrait23.zoom=clamp(portrait23.zoom*Math.exp(e.deltaY*.0014),.468,2.45);return}
  if(viewSweep22){e.preventDefault();inspectRadius23=clamp(inspectRadius23+e.deltaY*.0028,1.67,4.38);return}
@@ -12283,7 +12775,7 @@ function paintScene(t){
  else if(eye){
  driversEye(t)
  }else{
- let repair=!!S.job&&['maint','salvage','repack'].includes(S.job.id),range=repair?Math.max(6.7,dist*.77):dist
+ let repair=!!S.job&&['maint','salvage','repack'].includes(S.job.id),range=repair?Math.max(6.7,dist*.77):dist*(usingTouch31()?clamp(.82/camera.aspect,1,1.41):1)
  if(repair)a+=.42
  let speedFactor=clamp(Math.abs(S.v)/20,0,1)
  range+=speedFactor*.95
@@ -12325,6 +12817,7 @@ function advance(){
 function loop(now){
  requestAnimationFrame(loop)
  advance()
+ syncTouch31()
  if(performance.now()>notice)$('toast').style.display='none'
  let playing=mode==='play'||mode==='panel'&&!['pause','guide','mount','layout','radio26'].includes(tab)
  soundFrame(playing,now*.001)
@@ -12335,7 +12828,7 @@ function loop(now){
  if(mode!=='menu'&&now-lastUI>100){hud();lastUI=now}
 }
 batch(campKit26);batch(hybridKit26)
-scanProgress();titleTruck();build();menuUI();requestAnimationFrame(loop)
+installTouch31();scanProgress();titleTruck();build();menuUI();requestAnimationFrame(loop)
 
 // A chorded mouse click does not produce a second pointerdown. Listen for
 // that physical button transition so holding aim never blocks the trigger.

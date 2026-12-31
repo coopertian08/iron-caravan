@@ -698,13 +698,13 @@ function fadeStudio(){
  intro.animate([{opacity:1},{opacity:0}],{duration:310,easing:'ease-out',fill:'forwards'}).finished.then(closeStudio,closeStudio)
 }
 window.onerror=(msg,url,l)=>{
- closeStudio()
  let box=document.getElementById('error')
  if(/WebGL context/i.test(msg)){
+  studioDelay.then(fadeStudio)
   box.hidden=true
   document.getElementById('buttons').innerHTML='<div class="noGL31"><b>浏览器未能启动 3D 图形</b><p>请用系统浏览器 Safari、Chrome 或 Edge 打开此网址。若仍无法启动，请开启图形加速并重启浏览器。</p><button onclick="location.reload()">重试</button></div>'
   document.querySelector('.seed').hidden=true;document.getElementById('backruns').hidden=true
- }else box.textContent=msg+' / '+l
+ }else{closeStudio();box.textContent=msg+' / '+l}
 }</script>
 <script>/*
 The MIT License
